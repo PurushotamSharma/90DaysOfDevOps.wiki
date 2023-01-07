@@ -1,0 +1,62 @@
+Hello Everyone :
+Day:7
+In Today's Challenge we want to install docker and Jenkins in our operating system using terminal 
+
+Docker:
+       As we know docker is a software platform that allows you to build,test and deploy applications quickly. Docker packages software into standardized units called containers that have everything the software needs to run including libraries,system tools,code,and runtime.
+
+Step:1
+sudo apt-get update - First update all packages using this command.
+Step:2
+sudo apt-get install docker
+Step:3
+docker --version -To check that docker is install or not.
+![docker](https://user-images.githubusercontent.com/107574991/211144496-e82a648f-1997-48df-a82c-8a8a2ed1db50.png)
+
+Congrats You have install Docker Well Done!!!!!!!
+--------------
+
+Jenkins:
+       As we know Jenkins is a automation tool used for CI and CD pipeline.
+Don't Worry about what is CI CD we will discuss all these.
+CI is stands for Continuous Integration and CD is stands for Continuous Deployment.
+pipeline: pipeline is all that steps that we do for run the Jenkins.
+For install check following steps:
+
+Step:1
+First of all as you know that Jenkins is written in java programming language,so we want to install first java
+First we update our packages using command:
+sudo apt update
+
+Step:2
+Now we will install java in our operating system using command:
+sudo apt install openjdk-11-jre
+
+Step:3
+Now we check that Java is install or not ,for that we use command:
+java --version
+
+Step:4
+Now we start installing of Jenkins:
+Now we update again our package using command:
+sudo apt-get update 
+To install Jenkins write command:
+sudo apt-get install jenkins
+
+Step:5
+Now we start Jenkins using command:
+sudo systemctl enable jenkins
+next we start 
+sudo systemctl start jenkins
+For checking status use command:
+sudo systemctl status jenkins
+
+👍 Now don't worry about that what is systemctl 
+ systemctl command manages both system and service configurations, enabling administrators to manage the OS and control the status of services
+In easy way it is a process who manages all the software for start restart or stop and for status.
+
+ 
+  Note : Jenkins port is run on 8080 port number.
+
+Congrats you Install jenkins Also!!!! 🍾🍾🍾🍾
+
